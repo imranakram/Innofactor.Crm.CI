@@ -593,10 +593,10 @@ tests/            Pester suite
 
 ## Credits
 
-Shuffle was created by **[Jonas Rapp](https://jonasr.app/)**, who maintains the core engine and
-the XrmToolBox tools at [rappen/Xrm.Shuffle](https://github.com/rappen/Xrm.Shuffle). The DevOps
-tooling around it grew out of work at Cinteros and later Innofactor, and is now maintained by
-**Imran Akram**.
+Shuffle was created by **[Jonas Rapp](https://jonasr.app/)**. Its core engine and the XrmToolBox
+tools live at [rappen/Xrm.Shuffle](https://github.com/rappen/Xrm.Shuffle) and are now mainly
+maintained by **Imran Akram**, as is the DevOps tooling around it, which grew out of work at
+Cinteros and later Innofactor.
 
 Background reading:
 
