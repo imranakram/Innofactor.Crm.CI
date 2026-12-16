@@ -175,6 +175,11 @@ above whatever is then live - the same version-inversion rule applies.
 > **9.0.98** followed (ShuffleImport 9.0.14, ShuffleExport 9.0.15, and a new extension icon), so
 > the floor for a renumbered rollback is now ShuffleImport 9.0.15, ShuffleExport 9.0.16 and
 > extension 9.0.99.
+>
+> **9.0.99** and **9.0.100** have since taken more of the rollback's numbers (9.0.100 ships
+> MinifyJS 8.2.17, the same number the rollback uses). Rather than tracking each one here: renumber
+> every task above its version in `tests/fixtures/published-baseline.json`, and the extension above
+> that file's `publishedVersion`.
 
 Running the gate against it fails exactly two assertions, both correct:
 
