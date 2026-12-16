@@ -1,6 +1,6 @@
 {
-  "publishedVersion": "9.0.99",
-  "source": "InnofactorSE.cinteros-devutils-ci-build-tasks-9.0.99.vsix",
+  "publishedVersion": "9.0.100",
+  "source": "InnofactorSE.cinteros-devutils-ci-build-tasks-9.0.100.vsix",
   "tasks": {
     "ApplyVersionToAssemblies": {
       "id": "4d6fe5ed-c8e8-4782-ac11-97e27b7a72c5",
@@ -8,7 +8,7 @@
     },
     "MinifyJS": {
       "id": "e93a5c81-cd3e-41e4-91fd-84fa01922590",
-      "version": "8.2.16"
+      "version": "8.2.17"
     },
     "ObfuscateAssembly": {
       "id": "10403308-4cac-4f89-ad9b-a09f88df3a75",
