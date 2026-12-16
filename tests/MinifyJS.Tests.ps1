@@ -6,13 +6,18 @@
     access for the first install.
 #>
 
+# -Skip on a Describe is evaluated during discovery, before any BeforeAll has
+# run, so HasNode must be set here or the end-to-end tests are always skipped.
+BeforeDiscovery {
+    $script:HasNode = [bool](Get-Command node -ErrorAction SilentlyContinue) -and
+                      [bool](Get-Command npm  -ErrorAction SilentlyContinue)
+}
+
 BeforeAll {
     . $PSScriptRoot/TestHelpers.ps1
     $script:Root      = Get-RepoRoot
     $script:TaskDir   = Join-Path $Root 'Extension/Implementation/MinifyJS'
     $script:ScriptPs1 = Get-Content (Join-Path $TaskDir 'script.ps1') -Raw
-    $script:HasNode   = [bool](Get-Command node -ErrorAction SilentlyContinue) -and
-                        [bool](Get-Command npm  -ErrorAction SilentlyContinue)
 }
 
 Describe 'MinifyJS task script' {

@@ -124,7 +124,9 @@ Write-Host
 Write-Host
 Write-Host "Packing extension..."
 
-$Arguments = "--manifest-globs .\vss-extension.json --output-path $Output"
+# No '.\' prefix: newer tfx-cli matches manifests with glob, which treats '\' as
+# an escape character, so '.\vss-extension.json' finds nothing.
+$Arguments = "--manifest-globs vss-extension.json --output-path $Output"
 
 if ((Read-Host -Prompt "Update revision? [Y/N]").ToLower() -eq "y")
 {
